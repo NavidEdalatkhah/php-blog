@@ -1,0 +1,12 @@
+config.php
+.env
+
+/vendor/
+
+/uploads/*
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
